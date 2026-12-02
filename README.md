@@ -27,20 +27,6 @@ I Spend most of my time coding outstanding projects or practicing the Guitar �
 
 <img width="100%" src="https://skillicons.dev/icons?i=apple,linux,nodejs,react,next,remix,astro,javascript,typescript,markdown,vite,tailwind,materialui,prisma,firebase,postgresql,git,github,gitlab,docker,npm,pnpm,vscode,vscodium,neovim,vim,jest,vitest" />
 
-### Coding Status
-
-<!--START_SECTION:waka-->
-
-```txt
-JavaScript   16 hrs 37 mins        ██████████████████░░░░░░░   72.12 %
-Markdown     3 hrs 18 mins         ███▓░░░░░░░░░░░░░░░░░░░░░   14.38 %
-Other        1 hr 50 mins          ██░░░░░░░░░░░░░░░░░░░░░░░   08.01 %
-JSON         44 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.21 %
-Bash         11 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.83 %
-```
-
-<!--END_SECTION:waka-->
-
 ### Github Status
 
 <a href="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats?user_id=118150842" target="_blank" style="display: block" align="left">
